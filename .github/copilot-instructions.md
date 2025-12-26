@@ -1,0 +1,4 @@
+- Keep changes minimal and focused on the single Solve screen MVP.
+- Use Flutter with setState only; no state-management libraries.
+- Do not add extra screens, flows, or features beyond the spec.
+- Hardcode accepted answers arrays in code.

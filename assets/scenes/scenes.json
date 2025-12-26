@@ -1,0 +1,18 @@
+[
+  {
+    "id": "scene_001",
+    "videoAsset": "assets/videos/scene_001.mp4",
+    "englishSpoken": "What is your name?",
+    "englishAnswers": ["what is your name"],
+    "englishVariants": ["whats your name"],
+    "turkishAnswers": ["adin ne", "adin nedir", "senin adin ne"]
+  },
+  {
+    "id": "scene_002",
+    "videoAsset": "assets/videos/scene_002.mp4",
+    "englishSpoken": "I don’t know.",
+    "englishAnswers": ["i dont know"],
+    "englishVariants": ["i do not know"],
+    "turkishAnswers": ["bilmiyorum", "ben bilmiyorum"]
+  }
+]

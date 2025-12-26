@@ -1,0 +1,31 @@
+name: movie_clip_english_mvp
+description: MVP solve screen for short clip English learning.
+publish_to: "none"
+
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  in_app_purchase: ^3.1.11
+  flutter_tts: ^4.2.2
+  google_mobile_ads: ^5.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/scenes/scenes.json
+    - assets/sentences/sentences.json
+    - assets/avatar/
+    - assets/avatars/

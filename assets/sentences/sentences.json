@@ -1,0 +1,29 @@
+[
+  {
+    "text_en": "What is your name?",
+    "accepted_en": ["what is your name", "whats your name"],
+    "accepted_tr": ["adin ne", "adin nedir", "senin adin ne"],
+    "level": "basic",
+    "category": "general",
+    "profession": null,
+    "listen_limit": 5
+  },
+  {
+    "text_en": "I don't know.",
+    "accepted_en": ["i dont know", "i do not know"],
+    "accepted_tr": ["bilmiyorum", "ben bilmiyorum"],
+    "level": "intermediate",
+    "category": "general",
+    "profession": null,
+    "listen_limit": 3
+  },
+  {
+    "text_en": "Please take a seat.",
+    "accepted_en": ["please take a seat"],
+    "accepted_tr": ["lutfen oturun", "lutfen bir yere oturun"],
+    "level": "basic",
+    "category": "professional",
+    "profession": "doctor",
+    "listen_limit": 5
+  }
+]
